@@ -1,0 +1,41 @@
+body {
+  margin: 0;
+  height: 100vh;
+  background: linear-gradient(-45deg, #2196f3, #6eb8f5, #b2ebf2, #81d4fa);
+  background-size: 400% 400%;
+  animation: animarFondo 15s ease infinite;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@keyframes animarFondo {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+.logo-splash {
+  width: 800px;
+  transition: transform 0.3s ease;
+  cursor: pointer;
+  display: block; /* evita que tenga espacio invisible alrededor */
+  margin: 0 auto;
+  pointer-events: auto;
+}
+
+.logo-splash:hover {
+  transform: scale(1.2);
+}
+.logo-central {
+  display: inline-block;
+  padding: 0;
+  margin: 0;
+}
+
+

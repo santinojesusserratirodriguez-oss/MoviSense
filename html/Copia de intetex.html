@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MoviSense - Sensor de Movimiento</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://kit.fontawesome.com/your-fontawesome-kit.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+  <!-- SPLASH SCREEN INICIO -->
+<div id="pantalla-inicial">
+  <div class="logo-central" onclick="ocultarPantallaInicial()">
+  <img src="logosolo.PNG" alt="Logo Arduino" class="logo-splash"/>
+  </div>
+</div>
+<!-- SPLASH SCREEN FIN -->
+
+  <div class="contenedor">
+    <header class="encabezado">
+      <i class="fa-solid fa-shield-halved fa-3x"></i>
+      <h1 class="titulo">MoviSense - Sensor de Movimiento</h1>
+      <img src="logocirculo.png" alt="Logo Arduino" class="logo-header" />
+    </header>
+
+    <nav class="menu-horizontal">
+      <ul>
+        <li><a onclick="mostrarSeccion('home')">Inicio</a></li>
+        <li><a onclick="mostrarSeccion('objetivos')">Objetivos</a></li>
+        <li><a onclick="mostrarSeccion('fundamentacion')">Fundamentación</a></li>
+        <li><a onclick="mostrarSeccion('contacto')">Contacto</a></li> 
+        <li><a onclick="mostrarSeccion('equipo')">¿Quiénes somos?</a></li>
+      </ul>
+    </nav>
+
+    <main class="contenido">
+      <!-- HOME -->
+      <section id="home" class="seccion">
+        <h1>Bienvenidos a MoviSense</h1>
+        <p><em>Sensor de Movimiento para la Seguridad</em></p>
+        <p>En MoviSense desarrollamos un sensor de movimiento tecnológico enfocado en la protección de viviendas y comercios.</p>
+        <p>Nuestro sensor permite detectar la presencia de intrusos en tiempo real, activando una alarma y una luz LED como respuesta inmediata ante una posible amenaza.</p>
+        <p>Buscamos reducir riesgos y brindar tranquilidad a familias y emprendedores mediante tecnología accesible, eficiente y fácil de implementar.</p>
+        <p><strong>MoviSense:</strong> tecnología al servicio de tu seguridad.</p>
+
+        <div class="destacado">Sensor de Movimiento + Alarma Inteligente</div>
+        <ul class="lista-beneficios">
+          <li>Detección automática de movimiento</li>
+          <li>Activación inmediata de alarma y luz LED</li>
+          <li>Solución accesible y efectiva para seguridad</li>
+        </ul>
+
+        <div class="destacado">¿Por qué elegir MoviSense?</div>
+        <ul class="lista-beneficios">
+          <li>Mejora la seguridad de viviendas y negocios</li>
+          <li>Adaptabilidad a diferentes espacios</li>
+          <li>Respuesta rápida ante movimientos sospechosos</li>
+        </ul>
+
+        <div class="botones-home">
+  <a href="caracteristicas.html" class="boton-home">Características del Sistema</a>
+  <a href="elementos.html" class="boton-home">Elementos Utilizados</a>
+  <a href="funcionamiento.html" class="boton-home">Funcionamiento del Sensor</a>
+  <a href="ventajas.html" class="boton-home">Ventajas del Proyecto</a>
+</div>
+
+</section> <!-- ← ESTE CIERRE ES NECESARIO -->
+
+
+         <!-- FUNDAMENTACIÓN -->
+      <section id="fundamentacion" class="seccion">
+        <h2>Fundamentación</h2>
+        <p>La seguridad en viviendas y comercios es una necesidad en la sociedad actual, especialmente ante el aumento de robos. Muchos sistemas de seguridad disponibles en el mercado son costosos, lo que limita su accesibilidad para una parte importante de la población.</p>
+        <p>Este proyecto propone el desarrollo de un sistema de seguridad automatizado, basado en un sensor de movimiento conectado a una placa Arduino. Al detectar presencia en un área determinada, el sistema activa una alarma sonora y enciende una luz LED como señal de alerta.</p>
+        <p>Se trata de una solución tecnológica económica, funcional y de fácil implementación, ideal para viviendas, oficinas o pequeños negocios. El objetivo principal es ofrecer una alternativa accesible para mejorar la protección de espacios personales, utilizando herramientas de automatización simples y efectivas.</p>
+      </section>
+
+
+      <!-- OBJETIVOS -->
+      <section id="objetivos" class="seccion">
+        <h2>Objetivos</h2>
+        <p><strong>Objetivo General:</strong><br>
+          Desarrollar un sistema de seguridad automatizado mediante sensores de movimiento que permita detectar intrusiones y alertar a los usuarios de forma inmediata.
+        </p>
+
+        <p><strong>Objetivos Específicos:</strong></p>
+        <ul class="lista-beneficios">
+          <LI>Integrar correctamente el sensor con la placa Arduino UNO.</LI>
+          <LI>Programar el Arduino para procesar la señal del sensor y generar una respuesta.</LI>
+          <li>Activar un actuador (alarma o luz) al detectar movimiento.</li>
+        </ul>
+      </section>
+
+      <!-- EQUIPO -->
+<section id="equipo" class="seccion">
+  <h2>¿Quiénes somos?</h2>
+  <p>Somos estudiantes comprometidas con el desarrollo de soluciones tecnológicas aplicadas a la seguridad. Nuestro equipo está conformado por:</p>
+  <ul class="lista-beneficios">
+    <li>
+      <button class="miembro-btn" onclick="toggleInfo('santino')">Santino Serrati</button>
+      <div id="santino" class="info-miembro">
+        <img src="el santino .jpeg" alt="Santino Serrati">
+        <p>Encargado principal del desarrollo de MoviSense: diseñó y programó la página web completa (estructura, frontend y funcionalidades interactivas) y creó el logotipo que define la identidad del proyecto. Además realizó el armado físico del prototipo con Arduino, integrando sensores y componentes electrónicos, y escribió la mayor parte del código que corre en la placa para que el sensor de movimiento funcione correctamente y se comunique con la interfaz. Su trabajo unió diseño, programación y electrónica, asegurando que la presentación visual y el rendimiento técnico del sistema estuvieran perfectamente alineados.</p>
+      </div>
+    </li>
+
+    <li>
+      <button class="miembro-btn" onclick="toggleInfo('sofia')">Sofía Rolon</button>
+      <div id="sofia" class="info-miembro">
+        <img src="sofia rolon.jpeg" alt="Sofía Rolon">
+        <p>Responsable del diseño del banner principal del proyecto, el cual se convirtió en la carta de presentación visual de MoviSense. Gracias a su creatividad y dedicación, consiguió un diseño atractivo, moderno y profesional que logra captar la atención del público. Pero su trabajo no quedó allí: también colaboró con el diseño de la página web, aportando ideas creativas y mejoras estéticas que ayudaron a que el diseño fuese más equilibrado y agradable a la vista. Su aporte fue clave para transmitir la identidad del proyecto de forma clara, visualmente impactante y coherente con los objetivos del equipo.</p>
+      </div>
+    </li>
+
+    <li>
+      <button class="miembro-btn" onclick="toggleInfo('maia')">Maia Báez</button>
+      <div id="maia" class="info-miembro">
+        <img src="maia baez.jpeg" alt="Maia Báez">
+        <p>Se encargó de la elaboración del tríptico informativo, organizando los contenidos de forma clara, detallada y atractiva. Gracias a su dedicación, el material logró explicar de manera sencilla los objetivos del sistema, sus componentes principales y los beneficios que aporta a la comunidad. El tríptico se convirtió en una herramienta esencial para difundir el proyecto, ya que facilitó la comunicación del trabajo tanto a docentes como a compañeros. Además de su rol principal, aportó sugerencias para la presentación general del proyecto, contribuyendo a que MoviSense no solo fuera un prototipo funcional, sino también una propuesta bien explicada y entendida por todos.</p>
+      </div>
+    </li>
+
+    <li>
+      <button class="miembro-btn" onclick="toggleInfo('rojas')">Sofia Rojas</button>
+      <div id="rojas" class="info-miembro">
+        <img src="sofia rojas .jpeg" alt="Sofia Rojas">
+        <p>Encargada de la elaboración de la maqueta del proyecto, creando una representación física y visual del sistema de seguridad que permitió demostrar de forma práctica cómo funcionaba MoviSense en un entorno real. Gracias a su creatividad y dedicación, la maqueta ayudó a que la presentación fuera mucho más clara y dinámica. Además, colaboró activamente en la programación de la página web, apoyando en el desarrollo de partes del código y aportando ideas para mejorar su funcionamiento y presentación. Su trabajo combinó el aspecto visual con el técnico, aportando equilibrio al proyecto.</p>
+      </div>
+    </li>
+    <li>
+      <button class="miembro-btn" onclick="toggleInfo('ale')">Alejandro Ortiz</button>
+      <div id="ale" class="info-miembro">
+        <img src="ale ortiz.jpeg" alt="Alejandro Ortiz">
+        <p>Fue el encargado de la elaboración del documento de investigación en Word, recopilando y organizando la información necesaria para respaldar el proyecto. Su trabajo permitió que MoviSense tuviera una base teórica sólida y bien documentada, explicando desde los objetivos hasta el funcionamiento de los componentes. Además, colaboró con la programación del Arduino, aportando ideas y soluciones durante la escritura del código para mejorar el rendimiento del sistema. Gracias a su dedicación en la investigación y en la parte técnica, contribuyó a que el proyecto se presentara de manera completa, uniendo el aspecto académico con el desarrollo práctico.</p>
+      </div>
+    </li>
+  </ul>
+
+  <p>Con orientación del Prof. Ricardo Fabio, combinamos conocimientos de electrónica, programación y diseño de prototipos para resolver problemas reales de la comunidad.</p>
+</section>
+
+
+      
+      </section>
+
+      <!-- CONTACTO -->
+      <section id="contacto" class="seccion">
+        <div class="contact-container">
+          <div class="contact-column">
+            <div class="icon">
+              <i class="fa-solid fa-house"></i>
+            </div>
+            <h3>Visítanos</h3>
+            <p class="info">Colegio Salesianito, Asunción, Paraguay</p>
+          </div>
+          <div class="contact-column">
+            <div class="icon">
+              <i class="fa-solid fa-phone"></i>
+            </div>
+            <h3>Llámanos</h3>
+            <p class="info"><a href="tel:+595986616230">+595 986 616 230</a></p>
+          </div>
+          <div class="contact-column">
+            <div class="icon">
+              <i class="fa-solid fa-envelope"></i>
+            </div>
+            <h3>Contáctanos</h3>
+            <p class="info"><a href="mailto:movisense@colegiosalesianito.edu.py">movisense@colegiosalesianito.edu.py</a></p>
+          </div>
+        </div>
+        <script>
+          function toggleInfo(id) {
+  const info = document.getElementById(id);
+
+  const todos = document.querySelectorAll(".info-miembro");
+  todos.forEach((elemento) => {
+    if (elemento.id !== id) {
+      elemento.classList.remove("show");
+    }
+  });
+
+  if (info.classList.contains("show")) {
+    info.classList.remove("show");
+  } else {
+    info.classList.add("show");
+  }
+}
+
+</script>
+
+      </section>
+    </main>
+
+    <footer class="pie">&copy; 2025 MoviSense</footer>
+  </div>
+
+  <script>
+    function mostrarSeccion(id) {
+      const secciones = document.querySelectorAll(".seccion");
+      secciones.forEach((seccion) => seccion.style.display = "none");
+      const activa = document.getElementById(id);
+      if (activa) activa.style.display = "block";
+    }
+
+    document.addEventListener("DOMContentLoaded", () => {
+      mostrarSeccion("home");
+    });
+  </script>
+  <script src="splash.js"></script>
+<button onclick="window.location.href='fondo.html'">.</button>
+
+</body>
+</html>

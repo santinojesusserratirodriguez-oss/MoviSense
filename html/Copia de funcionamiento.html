@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Funcionamiento del Sensor - MoviSense</title>
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+</head>
+<body>
+  <div class="contenedor container py-4">
+    <header class="encabezado mb-4">
+      <h1 class="h3">Funcionamiento del Sensor</h1>
+    </header>
+
+    <main class="contenido">
+      <section class="seccion" style="display:block;">
+        <h2 class="h4">¿Cómo funciona el sensor de movimiento?</h2>
+        <p>El sensor de movimiento utilizado en este proyecto es un sensor PIR (infrarrojo pasivo). Detecta variaciones en la radiación infrarroja emitida por objetos que se mueven dentro de su campo de visión.</p>
+
+        <div class="destacado fw-semibold mb-2">Proceso de funcionamiento:</div>
+        <ul class="lista-beneficios">
+          <li>El sensor PIR monitorea continuamente el área donde está instalado.</li>
+          <li>Al detectar cambios en los niveles de radiación (p. ej., movimiento de una persona), envía una señal al Arduino.</li>
+          <li>El Arduino recibe la señal y ejecuta la acción programada: activa la alarma sonora y enciende un LED.</li>
+          <li>La respuesta alerta de inmediato sobre presencia no autorizada en el área protegida.</li>
+        </ul>
+
+        <p>El sistema es automático y reactivo. Es útil para seguridad doméstica y comercial.</p>
+
+        <a href="index.html#home" class="back-arrow btn btn-link p-0" aria-label="Volver al inicio" onclick="history.back(); return false;">← Volver</a>
+      </section>
+    </main>
+
+    <footer class="pie mt-4">&copy; 2025 MoviSense</footer>
+  </div>
+
+  <!-- Bootstrap JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
